@@ -6,6 +6,14 @@ The live service is hosted at `https://uk-drops-feed.8bitbudgets.workers.dev`. T
 
 **Docs:** [Homepage](https://uk-drops-feed.8bitbudgets.workers.dev) · [llms.txt](https://uk-drops-feed.8bitbudgets.workers.dev/llms.txt) · [OpenAPI 3.1](openapi.json) ([live](https://uk-drops-feed.8bitbudgets.workers.dev/openapi.json)) · [MCP](https://uk-drops-feed.8bitbudgets.workers.dev/mcp) · [Discord Bot Tutorial](docs/tutorial.md)
 
+## Example questions to ask your assistant
+
+- "What Pokémon preorders open in the UK this week?"
+- "When is the next Pokémon TCG set released in the UK, and what is the RRP?"
+- "Which Magic: The Gathering sealed boxes at Card Kingdom changed price this week?"
+- "What trading card releases and sale windows are coming up in Canada?"
+- "What One Piece or Lorcana sets are coming to the US in the next 60 days?"
+
 ## What the feed is
 
 - Official or permitted sources only. Always check the retailer before buying.
